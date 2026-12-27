@@ -1,0 +1,6 @@
+{
+  "appId": "com.aether.assistant",
+  "appName": "AETHER",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
